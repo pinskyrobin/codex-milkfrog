@@ -1,5 +1,7 @@
 # 奶蛙 · Codex 桌宠
 
+**简体中文** · [English](README.en.md)
+
 戴着粉睡帽的奶蛙，忙时陪你敲键盘，闲时偷吃一块饼干。
 
 ![奶蛙依次展示敲键盘、吃饼干、挥手、跑步和视线跟随](preview/milkfrog.gif)
