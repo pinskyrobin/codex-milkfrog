@@ -4,6 +4,8 @@
 
 戴着粉睡帽的奶蛙，忙时陪你敲键盘，闲时偷吃一块饼干。
 
+**[直接下载奶蛙 v1.0.0（ZIP）](https://github.com/pinskyrobin/codex-milkfrog/releases/download/v1.0.0/milkfrog-v1.0.0.zip)** · [更新说明](https://github.com/pinskyrobin/codex-milkfrog/releases/tag/v1.0.0)
+
 ![奶蛙依次展示敲键盘、吃饼干、挥手、跑步和视线跟随](preview/milkfrog.gif)
 
 预览从左到右依次是敲键盘、吃饼干、挥手、跑步和视线跟随。桌面上只会出现一只奶蛙。
@@ -12,7 +14,7 @@
 
 适用于支持本地自定义桌宠的 Codex 桌面端。下文以 macOS 为例。只需复制 [milkfrog](milkfrog/) 文件夹，无需安装依赖。
 
-1. 在 GitHub 点击 **Code → Download ZIP**，解压后打开 `codex-milkfrog-main`。
+1. 解压下载的 [`milkfrog-v1.0.0.zip`](https://github.com/pinskyrobin/codex-milkfrog/releases/download/v1.0.0/milkfrog-v1.0.0.zip)，得到 `milkfrog` 文件夹。
 2. 在 Finder 按 `⌘ ⇧ G`，输入 `~/.codex`。如果没有 `pets` 文件夹，先创建它。设置过 `CODEX_HOME` 的用户请改用该目录。
 3. 将整个 `milkfrog` 文件夹复制到 `pets` 下。若同名目录已存在，先把旧版移到其他目录备份。
 4. 打开 **设置 → Pets（桌宠）**，选中 **奶蛙**。如果列表还没刷新，等当前任务完成后完全退出并重新打开应用。

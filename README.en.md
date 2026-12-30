@@ -4,6 +4,8 @@
 
 In a pink nightcap, Milkfrog types along while you work and sneaks a cookie during breaks.
 
+**[Download Milkfrog v1.0.0 (ZIP)](https://github.com/pinskyrobin/codex-milkfrog/releases/download/v1.0.0/milkfrog-v1.0.0.zip)** · [Release notes](https://github.com/pinskyrobin/codex-milkfrog/releases/tag/v1.0.0)
+
 ![Milkfrog typing, eating a cookie, waving, running, and looking around](preview/milkfrog.gif)
 
 The preview shows five animations side by side. Only one Milkfrog appears on your desktop.
@@ -12,7 +14,7 @@ The preview shows five animations side by side. Only one Milkfrog appears on you
 
 These instructions cover macOS versions of the Codex desktop app that support local custom pets. The [milkfrog](milkfrog/) folder contains everything you need. You can skip the build tools if you just want the pet.
 
-1. On GitHub, select **Code → Download ZIP**. Unzip the archive and open `codex-milkfrog-main`.
+1. Extract [`milkfrog-v1.0.0.zip`](https://github.com/pinskyrobin/codex-milkfrog/releases/download/v1.0.0/milkfrog-v1.0.0.zip) to get the `milkfrog` folder.
 2. In Finder, press **⌘ ⇧ G** and enter `~/.codex`. If you set `CODEX_HOME`, open that directory instead. Create a folder named `pets` there if it doesn't exist.
 3. Copy the entire `milkfrog` folder into `pets`. If a folder with that name already exists, move it outside `pets` as a backup first.
 4. In Codex, open **Settings → Pets** and select **奶蛙**. That's Milkfrog's display name, even in English. If the list hasn't refreshed, let any active tasks finish, then quit and reopen the app.
