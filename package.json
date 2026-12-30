@@ -1,0 +1,15 @@
+{
+  "name": "codex-milkfrog",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node src/build.cjs",
+    "test": "node src/validate.cjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}
