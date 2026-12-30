@@ -1,0 +1,155 @@
+Milkfrog | 奶蛙 · codex-milkfrog
+https://github.com/pinskyrobin/codex-milkfrog
+
+简体中文
+==============
+
+本项目按内容分别授权。每项许可仅涵盖相应权利人有权授予的权利。
+同时分发代码和素材时，请分别遵守各自的条款。
+
+1. 软件许可（项目自定义 MIT-NC 1.0）
+-----------------------------------
+
+版权所有 © pinskyrobin 及各自的贡献者。
+
+本节适用于 src/ 中的源代码及其编译版本。MIT-NC 是本项目自定义的
+非商业软件许可，具体条款以本节为准。标准 MIT 许可不适用。
+
+在遵守下列条件的前提下，任何人均可免费、在全球范围内为非商业目的
+使用、复制、修改、合并、发布和分发本软件的全部或部分内容。
+
+- 非商业指主要目的并非获取商业利益或金钱报酬。未经相应权利人另行许可，
+  不得销售本软件或其修改版、将其集成到商业产品或服务中，或用于商业推广。
+  免费提供本身不足以认定为非商业使用。第 3 节另有许可的个人办公使用除外。
+- 在软件的所有副本或实质性部分中保留上述版权声明、本节许可条款、
+  以下免责声明及第 3 节的额外许可。随附本 LICENSE 文件即可满足此要求。
+
+在适用法律允许的最大范围内，本软件按原样提供，权利人不提供任何明示或
+默示的保证，包括适销性、特定用途适用性及不侵权保证。作者和版权人对
+因本软件或其使用、分发或其他处理而产生的任何索赔、损害或其他责任
+概不负责，无论该责任基于合同、侵权或其他事由。
+
+2. 桌宠素材许可（CC BY-NC-SA 4.0）
+----------------------------------
+
+milkfrog/ 和 preview/ 中的可授权原创内容采用知识共享署名-非商业性使用-
+相同方式共享 4.0 国际公共许可协议。重新渲染的图集和动画中复用或改编的
+本项目美术内容同样适用本节。仅使用渲染器不会使独立创作受本节约束。
+
+正式条款全文通过以下链接纳入本许可，素材的使用以该协议为准。
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans
+
+你可以为非商业目的复制、分享和改编这些素材。分享时请合理署名，提供
+来源和许可链接，保留适用的声明和已有修改记录，并注明所做的修改。
+分享改编作品时，须按该协议允许的相同方式共享条款授权。
+建议署名为 Milkfrog（奶蛙）© pinskyrobin，并附本文件顶部的仓库链接。
+
+3. 个人办公使用的额外许可
+-------------------------
+
+权利人另外明确允许个人在本人使用的私人或单位提供的电脑上，免费安装、
+复制、运行、编译、修改和重新生成本项目的软件与素材，作为自己的桌面
+陪伴。即使在受雇工作、自由职业或其他有报酬的工作期间，也适用此许可。
+仅供本人使用时，无需公开修改内容或在桌面上显示署名。
+
+本项额外许可不涵盖单位统一部署、向他人分发、商业产品或服务集成、
+销售或商业推广。这些用途须另按第 1、2 节判断，超出许可范围的须另行
+取得相应授权。本节不限制前两节已授予的任何权利，也不修改 CC 协议。
+使用单位设备时，仍须遵守单位的设备和软件管理规定。
+
+4. 第三方权利
+-------------
+
+本项目为非官方二次创作。原角色、参考作品、商标等第三方权利仍归其
+各自权利人所有。本项目不授予这些第三方权利，也不表示获得官方认可。
+第三方依赖遵循各自的许可。依法无需许可的使用不受本文件限制。
+
+
+English
+==============
+
+Each license applies to the material specified below and only to rights
+the respective rights holders can grant. When distributing both software
+and assets, follow the terms for each.
+
+1. Software license (project-specific MIT-NC 1.0)
+------------------------------------------------
+
+Copyright © pinskyrobin and the respective contributors.
+
+This section covers the source code in src/ and its compiled forms.
+MIT-NC refers to the custom noncommercial software license set out in
+this section. The standard MIT License does not apply.
+
+Permission is granted, free of charge, to anyone worldwide to use, copy,
+modify, merge, publish, and distribute all or part of the Software for
+noncommercial purposes, subject to the following conditions.
+
+- Noncommercial means that the use is not primarily intended for or
+  directed toward commercial advantage or monetary compensation. Selling
+  the Software or a modified version, integrating it into a commercial
+  product or service, or using it for commercial promotion requires
+  separate permission from the relevant rights holders. Offering it for
+  free does not by itself make a use noncommercial. Section 3 separately
+  permits personal use at work.
+- Include the copyright notice above, the terms and disclaimer in this
+  section, and the additional permission in Section 3 in all copies or
+  substantial portions of the Software. Including this LICENSE file
+  satisfies this requirement.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS
+PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE, DISTRIBUTION
+OR OTHER DEALINGS IN THE SOFTWARE.
+
+2. Desktop pet assets (CC BY-NC-SA 4.0)
+--------------------------------------
+
+The original material in milkfrog/ and preview/ that the rights holders
+can license is available under the Creative Commons Attribution-
+NonCommercial-ShareAlike 4.0 International Public License. This section
+also covers project artwork reproduced or adapted in regenerated sprite
+sheets and animations. Using the renderer alone does not subject
+independent artwork to these terms.
+
+The following legal code is incorporated by reference and governs use
+of the assets.
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en
+
+You may copy, share, and adapt these assets for noncommercial purposes.
+When sharing, give appropriate credit, link to the source and license,
+retain applicable notices and previous modification notices, and indicate
+any changes. When sharing adaptations, use terms permitted by the license's
+ShareAlike provision. Suggested credit is Milkfrog (奶蛙) © pinskyrobin
+with the repository link at the top of this file.
+
+3. Additional permission for personal use at work
+------------------------------------------------
+
+The rights holders separately grant individuals free permission to
+install, copy, run, compile, modify, and regenerate the software and
+assets for their own use as a desktop companion on personal or
+employer-provided computers they use. This permission applies during
+employment, freelance assignments, and other paid work. Personal use
+alone does not require publishing changes or displaying credit on screen.
+
+This additional permission does not cover organization-wide deployment,
+distribution to others, integration into commercial products or services,
+sales, or commercial promotion. Assess those uses under Sections 1 and 2
+and obtain separate permission for any use they do not cover. This
+section does not limit any rights granted above or modify the CC license.
+Workplace device and software policies still apply.
+
+4. Third-party rights
+---------------------
+
+This is an unofficial fan project. Rights in the underlying characters,
+reference works, trademarks, and other third-party material remain with
+their respective holders. This project grants no such third-party rights
+and implies no official endorsement. Third-party dependencies retain
+their own licenses. Nothing here limits uses permitted by law without
+a license.

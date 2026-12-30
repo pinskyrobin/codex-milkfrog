@@ -1,6 +1,6 @@
 # Milkfrog · A desktop pet for Codex
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Personal use at work is allowed](#licensing-and-personal-use-at-work)
 
 In a pink nightcap, Milkfrog types along while you work and sneaks a cookie during breaks.
 
@@ -100,4 +100,19 @@ Codex V3 uses a transparent, lossless 1536 × 3536 WebP with 8 columns and 17 ro
 
 The `cells()` function in [src/validate.cjs](src/validate.cjs) defines which cells contain frames. Open the full sprite sheet to inspect the animations omitted from the preview GIF.
 
-This unofficial fan creation is based on 奶蛙 (Milkfrog) and intended for personal use.
+## Licensing and personal use at work
+
+**You can use Milkfrog on your work computer.** Employees and freelancers may install, run, modify, and rebuild Milkfrog as a personal desktop companion on their own or employer-provided computers, including during paid work. You don't have to publish personal changes or display credit on screen. Follow your employer's software policies on work devices.
+
+| Material | License | Sharing requirements |
+| --- | --- | --- |
+| [Source code](src/) and compiled versions | [Project-specific MIT-NC 1.0](LICENSE) | You may use, modify, and distribute the software for noncommercial purposes. Include the full `LICENSE` file to preserve the copyright notice, permissions, and disclaimer. |
+| Original content the project can license in the [pet assets](milkfrog/) and [previews](preview/) | [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) | Share only for noncommercial purposes. Give credit, link to the source and license, retain applicable notices, and indicate changes. Share adaptations under terms allowed by the ShareAlike provision. |
+
+Personal use at work does not automatically cover organization-wide deployment or distribution to others. Selling the pet, bundling it with commercial products or services, or using it for commercial promotion requires separate permission. The project's custom MIT-NC license restricts commercial use. The standard MIT License does not apply.
+
+This unofficial fan project licenses only the rights its contributors can grant. Rights in the original characters and reference works remain with their respective holders. See [LICENSE](LICENSE) for the full terms.
+
+You can use the following credit when sharing the original assets. If you adapt them, add a description of your changes.
+
+> [Milkfrog (奶蛙)](https://github.com/pinskyrobin/codex-milkfrog) © pinskyrobin · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
